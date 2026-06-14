@@ -1,0 +1,5 @@
+customtkinter==5.2.2
+pandas
+numpy
+scikit-learn
+pillow
